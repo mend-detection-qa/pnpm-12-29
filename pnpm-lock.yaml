@@ -1,0 +1,29 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    {}
+
+  packages/app:
+    dependencies:
+      chalk:
+        specifier: ^5.3.0
+        version: 5.3.0
+
+  packages/tools:
+    {}
+
+packages:
+
+  chalk@5.3.0:
+    resolution: {integrity: sha512-Da+v4+HDXeF9DtnluggLXAnUD9Y68y1CQNOes6AKmrZdaN4FeUPXOg3lHvHJM8G5D7E3L+rPXHnIlCbgk/kA==}
+    engines: {node: ^12.17.0 || ^14.13 || >=16.0.0}
+
+snapshots:
+
+  chalk@5.3.0: {}
