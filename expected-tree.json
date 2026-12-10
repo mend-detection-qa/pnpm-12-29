@@ -1,0 +1,59 @@
+{
+  "generated_at": "2026-12-10T00:00:00Z",
+  "packages": {
+    "@probe/app": {
+      "dependencies": [
+        "chalk"
+      ],
+      "group": "main",
+      "optional": false,
+      "source": "local",
+      "source_detail": {
+        "workspace": "packages/app"
+      },
+      "version": "0.1.0"
+    },
+    "@probe/tools": {
+      "dependencies": [],
+      "group": "main",
+      "optional": false,
+      "source": "local",
+      "source_detail": {
+        "workspace": "packages/tools"
+      },
+      "version": "0.1.0"
+    },
+    "chalk": {
+      "dependencies": [],
+      "group": "main",
+      "hashes": [
+        "sha512-Da+v4+HDXeF9DtnluggLXAnUD9Y68y1CQNOes6AKmrZdaN4FeUPXOg3lHvHJM8G5D7E3L+rPXHnIlCbgk/kA=="
+      ],
+      "optional": true,
+      "source": "registry",
+      "source_detail": {
+        "integrity": "sha512-Da+v4+HDXeF9DtnluggLXAnUD9Y68y1CQNOes6AKmrZdaN4FeUPXOg3lHvHJM8G5D7E3L+rPXHnIlCbgk/kA==",
+        "registry": "https://registry.npmjs.org/"
+      },
+      "version": "5.3.0"
+    }
+  },
+  "pm": "pnpm",
+  "pm_version_tested": "7",
+  "pm_version_under_test": "12.29.0",
+  "root": {
+    "dependencies": [
+      "@probe/app",
+      "@probe/tools"
+    ],
+    "name": "pnpm-1229-release-probe",
+    "version": "0.1.0"
+  },
+  "schema_version": "1.2",
+  "source_file": "pnpm-lock.yaml",
+  "warnings": [
+    "toolDependencies (crate:ripgrep@14.1.1, rustup@tool:stable, aqua:jqorg/jq@1.7.1, gh-release:cli/cli@2.65.0) in packages/tools are pnpm 12.29 feature entries using non-registry source protocols. Mend UA pnpm resolver does not document support for these protocols as of probe creation. Tool deps are excluded from this expected tree; treat any Mend output for them as an exploratory finding.",
+    "dependenciesMeta.chalk.optional=true in packages/app is a pnpm 12.29 feature that marks a 'dependencies' entry as optional without moving it to 'optionalDependencies'. Mend UA may report chalk with optional=false if it only reads the lockfile importer dependencies section and does not cross-reference the manifest's dependenciesMeta field. A discrepancy here is a known gap candidate.",
+    "checksum_signing: chalk@5.3.0 carries a sha512 integrity in the lockfile. pnpm 12.29 rejects empty integrity strings for registry packages (treats them as validation errors). If scanning a pre-12.29 lockfile with integrity='' entries, Mend UA should handle the empty field gracefully rather than crashing."
+  ]
+}
