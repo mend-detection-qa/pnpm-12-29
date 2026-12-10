@@ -1,0 +1,10 @@
+{
+  "name": "@probe/tools",
+  "version": "0.1.0",
+  "toolDependencies": {
+    "ripgrep": "crate:ripgrep@14.1.1",
+    "rust-toolchain": "rustup@tool:stable",
+    "jq": "aqua:jqorg/jq@1.7.1",
+    "gh": "gh-release:cli/cli@2.65.0"
+  }
+}
